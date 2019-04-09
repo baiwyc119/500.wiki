@@ -8,3 +8,4 @@
  * 源资源:https://dumps.wikimedia.org/zhwiki/
  * gensim:https://github.com/RaRe-Technologies/gensim 
  * opencc:https://github.com/BYVoid/OpenCC
+ * jieba:https://github.com/fxsjy/jieba
