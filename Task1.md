@@ -3,9 +3,10 @@
 ##### 背景
  * 没有结构化的语料。
  * 爬虫程序目前还没有开始。
- * 还处理傻白甜的阶段
+ * 还处在傻白甜的阶段
 ##### 使用的东西
  * 源资源:https://dumps.wikimedia.org/zhwiki/
  * gensim:https://github.com/RaRe-Technologies/gensim 
  * opencc:https://github.com/BYVoid/OpenCC
  * jieba:https://github.com/fxsjy/jieba
+ * stopwords:https://github.com/goto456/stopwords
